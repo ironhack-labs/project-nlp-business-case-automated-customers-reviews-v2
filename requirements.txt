@@ -1,0 +1,19 @@
+# Core
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# NLP
+transformers
+datasets
+evaluate
+sentencepiece
+sentence-transformers
+
+# Web app
+gradio
+
+# Utils
+tqdm
